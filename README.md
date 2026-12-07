@@ -22,9 +22,9 @@ BioSand's finailized project database structure as seen below consists of three 
 *county_health* table includes a total of 85 county-level health outcomes and indicators in the following areas: health behaviors (tobacco use, diet and exercise, alcohol and drug use), clinical care (access to care, quality of care), social and economic factors (education, employment, income), physical environment (air quality) and demographics (age, race/ethnicity). 
 
 Further details on data sources, processing steps, and analyses are provided in the python code linked below:  
-+ Data [sources, cleaning and preparation](source_and_carpentry.py) for analysis.   
-+ Nitrogen: [Exploratory data analysis](ExploratoryDataAnalysis_Nitrogen.py) and [Geospatial autocorrelation](SpatialAutocorrelation_Nitrogen.py) (Hot spot analysis)  
-+ Low Birthweight: [Exploratory data analysis](ExploratoryDataAnalysis_LB.py) and [Geospatial autocorrelation](SpatialAutocorrelation_LB.py) (Hot spot analysis)   
++ Data [sources, cleaning and preparation](exploratory_data_analysis/source_and_carpentry.py) for analysis.   
++ Nitrogen: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_Nitrogen.py) and [Geospatial autocorrelation](SpatialAutocorrelation_Nitrogen.py) (Hot spot analysis)  
++ Low Birthweight: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_LB.py) and [Geospatial autocorrelation](SpatialAutocorrelation_LB.py) (Hot spot analysis)   
 + [Multiscale Geographical Weighted Regression](GWR_MGWR_LowBirthweight.py) (MGWR)
   
 <br/>
@@ -78,7 +78,7 @@ To examine the relationship between nitrogen and birth outcomes, a **Multiscale 
 
 *Feature Selection* 
 
-To better understand the relationship between nitrogen and low birthweight in the MGWR model, it was necessary to control for other factors that could influence low birthweight. [Correlation analyses](Correlation_LB.py), [forward selection process](FeatureSelection_LB.py), and [Ordinary Least Squares (OLS) regression](Regression_LB.py) were used to identify five additional independent variables from 85 county-level health indicators (see *county_health* table).   
+To better understand the relationship between nitrogen and low birthweight in the MGWR model, it was necessary to control for other factors that could influence low birthweight. [Correlation analyses](exploratory_data_analysis/Correlation_LB.py), [forward selection process](FeatureSelection_LB.py), and [Ordinary Least Squares (OLS) regression](Regression_LB.py) were used to identify five additional independent variables from 85 county-level health indicators (see *county_health* table).   
 
   
 <br/>
