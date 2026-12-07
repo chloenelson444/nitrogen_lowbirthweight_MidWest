@@ -25,9 +25,9 @@ BioSand's finailized project database structure as seen below consists of three 
 
 Further details on data sources, processing steps, and analyses are provided in the python code linked below:  
 + Data [sources, cleaning and preparation](exploratory_data_analysis/source_and_carpentry.py) for analysis.   
-+ Nitrogen: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_Nitrogen.py) and [Geospatial autocorrelation](SpatialAutocorrelation_Nitrogen.py) (Hot spot analysis)  
-+ Low Birthweight: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_LB.py) and [Geospatial autocorrelation](SpatialAutocorrelation_LB.py) (Hot spot analysis)   
-+ [Multiscale Geographical Weighted Regression](GWR_MGWR_LowBirthweight.py) (MGWR)
++ Nitrogen: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_Nitrogen.py) and [Geospatial autocorrelation](spatial_analysis/SpatialAutocorrelation_Nitrogen.py) (Hot spot analysis)  
++ Low Birthweight: [Exploratory data analysis](exploratory_data_analysis/ExploratoryDataAnalysis_LB.py) and [Geospatial autocorrelation](spatial_analysis/SpatialAutocorrelation_LB.py) (Hot spot analysis)   
++ [Multiscale Geographical Weighted Regression](spatial_analysis/GWR_MGWR_LowBirthweight.py) (MGWR)
   
 <br/>
 <br/>
@@ -80,7 +80,7 @@ To examine the relationship between nitrogen and birth outcomes, a **Multiscale 
 
 *Feature Selection* 
 
-To better understand the relationship between nitrogen and low birthweight in the MGWR model, it was necessary to control for other factors that could influence low birthweight. [Correlation analyses](exploratory_data_analysis/Correlation_LB.py), [forward selection process](FeatureSelection_LB.py), and [Ordinary Least Squares (OLS) regression](Regression_LB.py) were used to identify five additional independent variables from 85 county-level health indicators (see *county_health* table).   
+To better understand the relationship between nitrogen and low birthweight in the MGWR model, it was necessary to control for other factors that could influence low birthweight. [Correlation analyses](exploratory_data_analysis/Correlation_LB.py), [forward selection process](spatial_analysis/FeatureSelection_LB.py), and [Ordinary Least Squares (OLS) regression](spatial_analysis/Regression_LB.py) were used to identify five additional independent variables from 85 county-level health indicators (see *county_health* table).   
 
   
 <br/>
@@ -93,11 +93,11 @@ To better understand the relationship between nitrogen and low birthweight in th
 
 All selected variables demonstrated significant spatial autocorrelation (p < 0.05). These five factors were included in the MGWR model alongside nitrogen rate as independent predictor variables. These variables included:
 
-- Food insecurity (% of population lacking adequate access to food; correlation with low birthweight, *r* = 0.45)([GA](SpatialAutocorrelation_FoodInsecurity.py))
-- Percent African American (*r* = 0.36)([GA](SpatialAutocorrelation_AfricanAmerican.py))
-- Percent of adults reporting physical inactivity (*r* = 0.35)([GA](SpatialAutocorrelation_PhysicalInactivity.py))
-- Rate of preventable hospital stays (*r* = 0.31)([GA](SpatialAutocorrelation_PreventableHospitalStay.py))
-- Percent rural (*r* = −0.13)([GA](SpatialAutocorrelation_Rural.py))
+- Food insecurity (% of population lacking adequate access to food; correlation with low birthweight, *r* = 0.45)([GA](spatial_analysis/SpatialAutocorrelation_FoodInsecurity.py))
+- Percent African American (*r* = 0.36)([GA](spatial_analysis/SpatialAutocorrelation_AfricanAmerican.py))
+- Percent of adults reporting physical inactivity (*r* = 0.35)([GA](spatial_analysis/SpatialAutocorrelation_PhysicalInactivity.py))
+- Rate of preventable hospital stays (*r* = 0.31)([GA](spatial_analysis/SpatialAutocorrelation_PreventableHospitalStay.py))
+- Percent rural (*r* = −0.13)([GA](spatial_analysis/SpatialAutocorrelation_Rural.py))
 
  (<ins>GA</ins>) Geospatial autorrelation (Hot spot analysis) is provided in the python code linked next to each selected variable above.
 
