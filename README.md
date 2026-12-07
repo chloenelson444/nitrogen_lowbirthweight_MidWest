@@ -1,4 +1,4 @@
-## Nitrogen x Low Birth Weight (Geospatial Analysis)
+# Nitrogen x Low Birth Weight (Geospatial Analysis)
 
 ## Project Background
 BioSand Health Institute is a mock public health non-profit located in and serving the U.S. Environmental Protection Agency (EPA) Region 7 ( Mid West- Kansas, Iowa, Missouri, and Nebraska).
