@@ -8,8 +8,6 @@ The organization compiles regional health and environmental data, including beha
 
 **Goal**: To provide a nitrogen health risk assessment of county-level risk by analyzing spatial patterns between nitrogen concentrations and low birthweight outcomes
 
-An interactive PowerBI dashboard can be viewed [here](https://app.powerbi.com/view?r=eyJrIjoiZDNkZmRiYmQtNDViOC00NDU2LTk1ZDAtMzc1N2FkZGFiNDBiIiwidCI6IjA2MTM4ZTY4LWJmOGItNDUwYS1iMmJmLWYyNTljMjczYWYxNiJ9).  
-
 
 ### Data Structure and Initial Checks
 
@@ -38,8 +36,6 @@ Further details on data sources, processing steps, and analyses are provided in 
 ### Overview of Findings 
 
 The relationship between nitrogen levels and low birthweight (<2,500 g) rates varied across the Midwestern region (Kansas, Iowa, Missouri, and Nebraska) — with higher nitrogen rates in  northern Missouri, central Nebraska, and Kansas corresponding to increased rates of low birthweight. Recommendations include targeting efforts to reduce the impact of nitrogen runoff on birth outcomes in these  affected focus areas. 
-
-Below is the summary section from the Power BI dashboard. More examples are included through the report. The entire interactive dashboard can be viewed [here](https://app.powerbi.com/view?r=eyJrIjoiZDNkZmRiYmQtNDViOC00NDU2LTk1ZDAtMzc1N2FkZGFiNDBiIiwidCI6IjA2MTM4ZTY4LWJmOGItNDUwYS1iMmJmLWYyNTljMjczYWYxNiJ9). 
 
 ![](nitrogen_images/summary.png)
   
