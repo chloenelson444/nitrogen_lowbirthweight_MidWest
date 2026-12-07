@@ -126,5 +126,7 @@ These findings suggest that the impact of nitrogen varies by county, potentially
 ![](nitrogen_images/summary.png)
 
 References:
+
 Semprini, J. (2025). Public Water Quality and Birth Outcomes: Evidence from the World’s Largest Nitrate Removal Facility. medRxiv, 2025-05.  
+
 Temkin, A., Evans, S., Manidis, T., Campbell, C., & Naidenko, O. V. (2019). Exposure-based assessment and economic valuation of adverse birth outcomes and cancer risk due to nitrate in United States drinking water. Environmental research, 176, 108442.
